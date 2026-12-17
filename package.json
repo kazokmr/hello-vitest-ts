@@ -39,7 +39,7 @@
     "eslint": "^8.56.0",
     "eslint-config-prettier": "^9.1.0",
     "eslint-plugin-react": "^7.33.2",
-    "geckodriver": "^4.3.0",
+    "geckodriver": "^4.5.1",
     "husky": "^8.0.3",
     "jsdom": "^24.0.0",
     "playwright": "^1.55.1",
